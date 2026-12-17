@@ -5,7 +5,7 @@ or to MAKEFUN_OUTPUT_DIR/entry.png when that is set. The picture was
 generated for this bounty (a tiny flour-dusted kitchen robot
 proudly holding a hilariously lopsided sourdough loaf) and is
 embedded below as base64 so the program is self-contained and
-deterministic: every run writes the same picture.
+deterministic: every run writes the same picture, byte for byte.
 """
 
 import base64
